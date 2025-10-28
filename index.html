@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HelpHub</title>
+<!-- Intégration Bootstrap via CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<!-- Navbar Bootstrap -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top" >
+    <div class="container">
+        <img src="images/logo.png" alt="helphub" id="logo" class="mb-4" />
+        <a class="navbar-brand fw-bold" href="#">HelpHub</a>
+    <button 
+        class="navbar-toggler" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#navbarContent"
+    >
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+        <ul class="navbar-nav">
+        <li class="nav-item dropdown">
+            <a 
+            class="nav-link dropdown-toggle" href="#" 
+            role="button" 
+            data-bs-toggle="dropdown"
+            >
+            <i class="ri-user-3-fill"></i> S'identifier
+            </a>
+            <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#" onclick="association()">Association</a></li>
+            <li><a class="dropdown-item" href="#" onclick="donateur()">Donateur</a></li>
+            </ul>
+        </li>
+        </ul>
+    </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="hero" class="d-flex align-items-center">
+    <div class="container text-center">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+        <p class="lead mb-4" style="margin-top: 40px;">
+            <strong>
+            HelpHub est une plateforme solidaire qui connecte
+            les donateurs et les associations pour faciliter
+            les actions humanitaires.HelpHub connecte les organisations caritatives avec les donateurs pour financer des projets
+            qui aident les personnes dans le besoin. Rejoignez-nous pour rendre le monde meilleur
+            </strong>
+        </p>
+            <h2 class="mb-4">DONATE 4 a better world</h2>
+        </div>
+    </div>
+    </div>
+</section>
+<section class="container py-5">
+    <div class="row g-4 align-items-start">
+      <!-- Colonne 1 : Impact des Dons -->
+      <div class="col-lg-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <h2 class="card-title">Impact des Dons</h2>
+            <p class="card-text text-muted mb-4">
+              Découvrez comment vos dons font la différence
+            </p>
+  
+            <!-- Progress Bars -->
+            <div class="mb-3">
+              <div class="d-flex justify-content-between mb-1">
+                <span>Projets éducatifs</span><span>85%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar bg-primary" style="width:85%"></div>
+              </div>
+            </div>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between mb-1">
+                <span>Soutien sanitaire</span><span>78%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar bg-success" style="width:78%"></div>
+              </div>
+            </div>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between mb-1">
+                <span>Programmes alimentaires</span><span>92%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar bg-warning" style="width:92%"></div>
+              </div>
+            </div>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between mb-1">
+                <span>Aide d'urgence</span><span>65%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar bg-danger" style="width:65%"></div>
+              </div>
+            </div>
+  
+            <div class="text-end text-muted mt-4">
+              Basé sur les projets financés en 2023-2024
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Colonne 2 : Nos valeurs -->
+      <div class="col-lg-6">
+        <div class="card shadow-sm h-100 border-0">
+          <div class="card-body">
+            <h2 class="card-title mb-4">Nos valeurs</h2>
+            <div class="row gy-4">
+              <div class="col-6 d-flex">
+                <div class="me-3 icon-box">
+                  <i class="fas fa-heart"></i>
+                </div>
+                <div>
+                  <strong>Compassion</strong><br>
+                  Nous croyons au pouvoir de l’empathie.
+                </div>
+              </div>
+              <div class="col-6 d-flex">
+                <div class="me-3 icon-box">
+                  <i class="fas fa-balance-scale"></i>
+                </div>
+                <div>
+                  <strong>Transparence</strong><br>
+                  Engagement total et suivi clair.
+                </div>
+              </div>
+              <div class="col-6 d-flex">
+                <div class="me-3 icon-box">
+                  <i class="fas fa-handshake"></i>
+                </div>
+                <div>
+                  <strong>Communauté</strong><br>
+                  La force des liens solidaires.
+                </div>
+              </div>
+              <div class="col-6 d-flex">
+                <div class="me-3 icon-box">
+                  <i class="fas fa-shield-alt"></i>
+                </div>
+                <div>
+                  <strong>Intégrité</strong><br>
+                  Respect des plus hauts standards.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex justify-content-center mb-4" style="margin-top: 20px;">
+            <button id="sort-progress" class="btn btn-outline-primary me-3" onclick="window.location.href='association_login.php';">je suis association</button>
+            <button id="sort-values" class="btn btn-outline-secondary"  onclick="window.location.href='donateur_login.php';">je suis donateur</button>
+        </div>
+    </div>
+    </div>
+</section>
+<!-- Footer -->
+<footer class="bg-dark text-light pt-5">
+  <div class="container">
+    <div class="row gy-4">
+      <!-- About -->
+      <div class="col-md-4">
+        <h5 class="text-uppercase mb-3">À propos de HelpHub</h5>
+        <p>HelpHub est une plateforme dédiée à la mise en relation entre associations et donateurs, pour soutenir des projets solidaires partout dans le monde.</p>
+      </div>
+
+      <!-- Resources -->
+      <div class="col-md-4">
+        <h5 class="text-uppercase mb-3">Ressources utiles</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2">
+            <a href="https://unsplash.com/s/photos/charity" target="_blank" class="text-light text-decoration-none">
+              📸 Unsplash – Photos de projets solidaires
+            </a>
+          </li>
+          <li class="mb-2">
+            <a href="https://www.pexels.com/search/charity/" target="_blank" class="text-light text-decoration-none">
+              📷 Pexels – Images gratuites
+            </a>
+          </li>
+          <li class="mb-2">
+            <a href="https://medium.com/tag/fundraising" target="_blank" class="text-light text-decoration-none">
+              📖 Medium – Articles sur le fundraising
+            </a>
+          </li>
+          <li>
+            <a href="https://www.charitywater.org/" target="_blank" class="text-light text-decoration-none">
+              💧 Charity: water – Exemples de projets
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Community & Contact -->
+      <div class="col-md-4">
+        <h5 class="text-uppercase mb-3">Communauté & Contact</h5>
+        <ul class="list-unstyled mb-3">
+          <li class="mb-2">
+            <a href="https://github.com/YourOrg/HelpHub" target="_blank" class="text-light text-decoration-none">
+              💻 GitHub – Code open-source
+            </a>
+          </li>
+          <li class="mb-2">
+            <a href="https://twitter.com/HelpHub" target="_blank" class="text-light text-decoration-none">
+              🐦 Twitter – Suivez-nous
+            </a>
+          </li>
+          <li>
+            <a href="mailto:contact@helphub.org" class="text-light text-decoration-none">
+              ✉️ contact@helphub.org
+            </a>
+          </li>
+        </ul>
+
+      </div>
+    </div>
+
+    <hr class="border-light mt-5">
+
+    <div class="text-center pb-3">
+      <small>&copy; 2025 HelpHub. Tous droits réservés.</small>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
